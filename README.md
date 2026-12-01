@@ -1,16 +1,16 @@
-## Hi there 👋
+### Olá, eu sou o Augusto 👋
 
-<!--
-**AugustoFrancoDev/AugustoFrancoDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graduando em **Sistemas de Informação** na Universidade Federal de Lavras (UFLA), com foco em **Desenvolvimento de Software**, **Ciência de Dados** e **Segurança em IA/LLMs**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 💻 Stack Principal
+- **Linguagens:** Java, Python, C++, SQL
+- **Backend & Web:** Spring Boot, MySQL, React, HTML/CSS
+- **Dados & IA:** Pandas, NumPy, Scikit-Learn, Jupyter, arquiteturas RAG
+- **Ferramentas:** Linux, Git, Neovim
+
+#### 🚀 Foco Atual
+- **Desenvolvimento de Software:** Construção de aplicações backend com Java, modelagem relacional em MySQL e sistemas orientados a objetos.
+- **Segurança em LLMs:** Pesquisa sobre vulnerabilidades, métricas de avaliação e estratégias de mitigação usando RAG e fine-tuning.
+- **Fundamentos de Computação:** Implementação manual de estruturas de dados, algoritmos e gerenciamento de memória em C++.

@@ -1,4 +1,4 @@
-### Olá, eu sou o Augusto 👋
+### Meu nome é Augusto👋
 
 Graduando em **Sistemas de Informação** na Universidade Federal de Lavras (UFLA), com foco em **Desenvolvimento de Software**, **Ciência de Dados** e **Segurança em IA/LLMs**.
 
